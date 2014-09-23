@@ -3,12 +3,22 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.1.1
+Fix crash with modal dialogs
+
+*Details:*
+
+Fixes a crash when trying to use the shotgun menu while a modal dialog is opened.
+
+
 # v0.1.0
 #23021: 3DS Max Engine w/MaxPlus
 
 *Details:*
 
 Updated engine to work with MaxPlus instead of Blur's python distribution for 3ds max, thus removing the dependency.
+
+
 
 
 
