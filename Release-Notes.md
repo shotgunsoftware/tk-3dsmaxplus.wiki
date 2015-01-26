@@ -3,6 +3,15 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.1.7
+Fixed debug logging and SSL fix
+
+*Details:*
+
+- Enabling debug logging would cause 3ds Max to hang - this has now been fixed.
+- The previous fix for the Python SSL slowdown bug wasn't being applied correctly - this has now been fixed.
+
+
 # v0.1.6
 Fix 3ds Max when merging objects
 
@@ -52,6 +61,8 @@ Fixes a crash when trying to use the shotgun menu while a modal dialog is opened
 *Details:*
 
 Updated engine to work with MaxPlus instead of Blur's python distribution for 3ds max, thus removing the dependency.
+
+
 
 
 
