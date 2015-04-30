@@ -6,8 +6,6 @@ questions about a particular release, don't hesitate to contact our support team
 # v0.1.8
 Update 3ds Max version compatibility to include 2016
 
-*Details:*
-
 
 
 
