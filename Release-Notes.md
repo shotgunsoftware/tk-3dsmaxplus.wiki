@@ -3,11 +3,19 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.1.9
+**2015-Dec-3**
+
+Logging using `engine.log_*` is no longer blocking.
+
+*Details:*
+
+A deadlock would occur when a background thread was logging through the engine's `log` methods while the main thread was waiting for the background thread to complete.
+
+**Note that this fix requires Core API 0.16.35.**
+
 # v0.1.8
 Update 3ds Max version compatibility to include 2016
-
-
-
 
 # v0.1.7
 Fixed debug logging and SSL fix
