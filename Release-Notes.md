@@ -3,6 +3,15 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.1.13
+**2016-Mar-10**
+
+Parents Qt dialogs to Max's main window.
+
+*Details:*
+
+As of the 2016 SP1 release, Max can have Qt widgets parented to its main window. The Maxplus engine will now attempt to do so for any version of Max of that release or newer.
+
 # v0.1.12
 **2016-Feb-23**
 
