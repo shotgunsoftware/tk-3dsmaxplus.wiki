@@ -3,6 +3,11 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.4.1
+**2017-Jun-29**
+
+Minor adjustments to logging output
+
 # v0.4.0
 **2017-May-03**
 
@@ -141,6 +146,8 @@ Fixes a crash when trying to use the shotgun menu while a modal dialog is opened
 *Details:*
 
 Updated engine to work with MaxPlus instead of Blur's python distribution for 3ds max, thus removing the dependency.
+
+
 
 
 
