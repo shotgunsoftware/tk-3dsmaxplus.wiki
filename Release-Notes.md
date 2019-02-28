@@ -3,6 +3,15 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.5.5
+**2019-Feb-28**
+
+Simplifies window parenting logic for modern Max versions.
+
+*Details:*
+
+In modern 3ds Max, we're able to get the main window via MaxPlus. In that case, we can skip the older, more complicated logic for window parenting and use the more standard approach taken by most other integrations.
+
 # v0.5.4
 **2019-Feb-07**
 
@@ -171,7 +180,6 @@ Fixes a crash when trying to use the shotgun menu while a modal dialog is opened
 *Details:*
 
 Updated engine to work with MaxPlus instead of Blur's python distribution for 3ds max, thus removing the dependency.
-
 
 
 
