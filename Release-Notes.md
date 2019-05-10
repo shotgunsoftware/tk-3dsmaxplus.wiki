@@ -3,6 +3,11 @@ changes we did for each release. We try to be as detailed as possible and includ
 bugs we have fixed, features we have added and things that may have changed. If you have
 questions about a particular release, don't hesitate to contact our support team!
 
+# v0.5.7
+**2019-May-10**
+
+Changes the way in which the parent widget is gathered in the specific 2018 - 2019 versions of 3dsmax, to fix occasional errors that would occur during startup.
+
 # v0.5.6
 **2019-Mar-05**
 
