@@ -6,11 +6,11 @@ questions about a particular release, don't hesitate to contact our support team
 # v0.5.10
 **2020-Jan-23**
 
-Allows to launch the 3ds Max from an environment using Python 3.
+Fixes the software detection logic so tk-multi-launchapp running under Python 3 can launch 3ds Max.
 
 *Details:*
 
-This allows to launch 3ds Max from the `tank` command when Python 3 is configured as the project interpreter. Note that 3ds Max 2020 and previous versions do not support Python 3 themselves.
+This allows to launch 3ds Max from an environment running Python 3. Note that 3ds Max 2020 and previous versions do not support Python 3 themselves.
 
 # v0.5.9
 **2020-Jan-16**
